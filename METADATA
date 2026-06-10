@@ -9,9 +9,10 @@ third_party {
     type: HOMEPAGE
     value: "https://commons.apache.org/proper/commons-lang/"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/apache/commons-lang.git"
+    version: "eaff7e0a693455081932b53688029f0700447305"
   }
   version: "eaff7e0a693455081932b53688029f0700447305"
   last_upgrade_date { year: 2023 month: 02 day: 13 }
